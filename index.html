@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Bear Funded</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Bear Funded</div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#accounts">Accounts</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="cta" href="#signup">Sign Up</a>
+    </nav>
+    <div class="hero" id="home">
+      <div class="hero-content">
+        <h1>Trade Like the Greatest.</h1>
+        <p>Get funded up to $800,000 with transparent rules and the best trader-friendly conditions.</p>
+        <a class="hero-btn" href="#signup">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="accounts" id="accounts">
+    <h2>Account Types</h2>
+    <div class="card-group">
+      <div class="card">
+        <img src="https://img.icons8.com/ios-filled/80/42da8d/wallet.png" alt="Wallet Icon" />
+        <h3>1-Step Challenge</h3>
+        <p>Funding: $15,000 to $200,000</p>
+        <p>No time limit, simple rules.</p>
+      </div>
+      <div class="card">
+        <img src="i class="fa-duotone fa-solid fa-sack-dollar fa-sm style="--fa-primary-color: #00f51d; --fa-secondary-color: #00ff1e;"></i>" alt="Clipboard Icon" />
+        <h3>2-Step Challenge</h3>
+        <p>Funding: $5,000 to $200,000</p>
+        <p>Standard evaluation, flexible sizing.</p>
+      </div>
+      <div class="card">
+        <img src="https://img.icons8.com/ios-filled/80/42da8d/shield.png" alt="Shield Icon" />
+        <h3>Goat Account</h3>
+        <p>Funding: $8,000 to $100,000</p>
+        <p>No min trading days, trade your way.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rules" id="rules">
+    <h2>Trading Rules</h2>
+    <ul>
+      <li>Max Daily Drawdown: <b>3%</b></li>
+      <li>Max Total Drawdown: <b>6%</b></li>
+      <li>Profit Targets: <b>Phase 1: 8%</b>, <b>Phase 2: 4%</b></li>
+      <li>Profit Split: <b>80/20</b></li>
+      <li>Holding over weekends and news trading allowed with conditions.</li>
+    </ul>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>How do I get funded?</h3>
+      <p>Choose your preferred account type and complete the trading challenge with discipline to unlock funding of up to $800,000.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Are there hidden fees?</h3>
+      <p>No. All fees and rules are 100% transparent—you see what you get!</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I hold trades over the weekend?</h3>
+      <p>Yes, holding trades over weekends is allowed except for some specific conditions.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GoatStyle Prop Firm. All rights reserved.</p>
+  </footer>
+  <script>
+  const sections = document.querySelectorAll('section');
+
+  function revealSections() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    sections.forEach(section => {
+      const sectionTop = section.getBoundingClientRect().top;
+
+      if (sectionTop < triggerBottom) {
+        section.classList.add('visible');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealSections);
+  window.addEventListener('load', revealSections);
+</script>
+<script>
+  document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetID = this.getAttribute('href');
+      const targetSection = document.querySelector(targetID);
+      if (targetSection) {
+        targetSection.scrollIntoView({
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+</script> 
+</body>
+</html>
